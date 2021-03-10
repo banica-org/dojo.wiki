@@ -20,7 +20,7 @@ https://github-api.kohsuke.org/
 
 ```
 { 
-	email: string
+	username: string
 }
 ```
 
@@ -45,7 +45,7 @@ URL: string
 
 ```
 { 
-	email: string
+username: string
 }
 ```
 
