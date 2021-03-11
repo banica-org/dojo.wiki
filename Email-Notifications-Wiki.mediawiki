@@ -1,0 +1,23 @@
+<h2>How to send email notifications </h2>
+
+1.Preparation:
+
+	&emsp;&emsp;1.1.In user-responses.json add any user you’d like.
+
+	&emsp;&emsp;1.2.In leaderboard-responses.json add a “dynamic” leaderboard, starting from [] and adding users to artificially make a leaderboard progression.
+
+	&emsp;&emsp;1.3.In application.properties the fields spring.mail.username and spring.mail.password need to be hardcoded with a valid login to an email, which is the sender email.
+
+2.Start the application (module app-mock and module notification).
+
+3.When it’s starting it reads all the bean in EmailConfig and the application.properties properties to setup your gmail email sender.
+
+4.Go to https://localhost:8080/ and use username dojoadmin and pass dojopass.
+
+5.When logged in under the Sensei e-mail(s) you can set a receiver email address or a list of them separated by “;”.
+
+6.Choose when the notification is triggered and start the notifications, which starts the “dynamic” leaderboard rolling.
+
+7.If you check the “Notify contestant for change in his position” it sends an email to everyone in the leaderboard if there is a change in the position in it.
+
+8.If there are changes which concern you in the leaderboard (the leaderboard checks its’ old and new state for differences in LeaderboardNotifierServise) it gets the necessary info for you and sends an email (in class EmailNotificationService) for every change.
