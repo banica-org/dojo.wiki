@@ -20,5 +20,4 @@
 3.	Sample output after running both commands
 
         That image shows what an output would look like if a user solution didn’t pass the tests
-
-        ![img](https://user-images.githubusercontent.com/53303687/111088878-009bc680-8532-11eb-9768-9e1b160ca943.png)
+<img width="213" alt="Picture1" src="https://user-images.githubusercontent.com/53303687/111089469-b49e5100-8534-11eb-89e6-df94165bfb11.png">
