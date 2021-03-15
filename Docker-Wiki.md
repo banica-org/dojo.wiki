@@ -19,5 +19,5 @@
 
 3.	Sample output after running both commands
 
-        That image shows what an output would look like if a user solution didn’t pass the tests
-<img width="213" alt="Picture1" src="https://user-images.githubusercontent.com/53303687/111089469-b49e5100-8534-11eb-89e6-df94165bfb11.png">
+        After successful builds the image bellow shows what an output would look like if a user solution didn’t pass the tests
+<img width="320" alt="Picture1" src="https://user-images.githubusercontent.com/53303687/111089469-b49e5100-8534-11eb-89e6-df94165bfb11.png">
