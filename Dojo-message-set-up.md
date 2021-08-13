@@ -1,4 +1,4 @@
-1. First you need to have the two projects (**dojo **and **codenjoy**), **pgAdmin db**, **postman** and **docker**.
+1. First you need to have the two projects (**dojo** and **codenjoy**), **pgAdmin db**, **postman** and **docker**.
 2. You have to make a db called codenjoy in pgAdmin.
 3. You start codenjoy.
 4. While codenjoy is starting you start dojo's messages module.
